@@ -1,0 +1,67 @@
+- summary: |
+    Не подписан чек бокс на главной странице магазина 
+  environment: |
+    Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
+    Windows 11 Version 25H2
+  steps-to-reproduce: |
+    - Открыть https://products-store.hexlet.app/
+  expected-result: |
+    Все чекбоксы фильтра "Производитель" подписаны
+  actual-result: |
+    Один чек бокс не подписан. empty-checkbox.png
+
+- summary: |
+    Не корректное отображение на мобильном экране  
+  environment: |
+    Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
+    Windows 11 Version 25H2
+  steps-to-reproduce: |
+    - Открыть главную страницу магазина
+    - Открыть DevTools
+    - В Dimensions выбрать Iphone 16
+  expected-result: |
+    Сайт должен корректно отображаться на мобильном устройстве.
+  actual-result: |
+    Элементы интерефейса выходят за рамки. смещаются и пропадают mobile-layout-broken.png
+
+- summary: |
+    На главной странице магазина отображаются не все бренды товаров существующих в магазине. при переключении страницы бренды меняются   
+  environment: |
+    Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
+    Windows 11 Version 25H2
+  steps-to-reproduce: |
+    - Проверить список брендов в фильтре "Производитель" на первой странице
+    - Нажать кнопку "Следующая" (Next)
+    - Проверить список брендов в фильтре "Производитель" на второй странице
+  expected-result: |
+    В филтьре "Производитель" должен отображаться полный перичень производителей
+  actual-result: |
+    При смене страницы список производителей меняется page1.png, page2.png, page3.png
+
+- summary: |
+    Не возможно оформить заказ    
+  environment: |
+    Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
+    Windows 11 Version 25H2
+  steps-to-reproduce: |
+    - Нажать "Оформить заказ"
+    - Проверить ответ сервера и сообщение в UI
+  expected-result: |
+    Заказ оформляется 
+  actual-result: |
+    Заказ не оформляется. Происходит ошибка на стороне сервера orders-error.png
+
+- summary: |
+    Подробное описание товаров не не переводится на русский и испанский языки    
+  environment: |
+    Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
+    Windows 11 Version 25H2
+  steps-to-reproduce: |
+    - Переключить язык на "Russian"
+    - Проверить описание товара
+    - Переключить язык на "Spanish"
+    - Проверить описание товара
+  expected-result: |
+    Описание товара переводится 
+  actual-result: |
+    Описание товара не переводится lang1.png, lang2.png
