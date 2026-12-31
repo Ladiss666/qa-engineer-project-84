@@ -148,7 +148,7 @@ bugreports:
     actual-result: |
       Блокируется фильтрация по производителю и цене. Пропадают кнопки пагинации.
 
-- summary: |
+  - summary: |
       Отсутствует сообщение о ненайденном товаре
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -161,7 +161,7 @@ bugreports:
     actual-result: |
       Появялется полнуый список товаров сайта как до начла поиска
 
-- summary: |
+  - summary: |
       Нельзя изменять количество товара в корзине
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -175,7 +175,7 @@ bugreports:
     actual-result: |
       Отсутсвует возможность увеличивать или уменьшать количество данного товара в корзине 
 
-- summary: |
+  - summary: |
       Нельзя оформить заказ в корзине 
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -190,7 +190,7 @@ bugreports:
     actual-result: |
       Заказ оформляется. Ошибки не появляются. 
 
-- summary: |
+  - summary: |
       Не отображается полный список брендов на первой старнице
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -202,7 +202,7 @@ bugreports:
     actual-result: |
       Список брендов один на весь магазин. При смене страниц не меняется  
 
-- summary: |
+  - summary: |
       Отсутсвует локализация описания товаров 
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -216,7 +216,7 @@ bugreports:
     actual-result: |
       При смене языка локализации описание товаров переводится  
 
-- summary: |
+  - summary: |
       Не сохраняется выбраный язык локализации 
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -230,7 +230,7 @@ bugreports:
     actual-result: |
       Остается выбраный вами язык  
 
-- summary: |
+  - summary: |
       При переходе во вкладку "Магазин" слетает локализация 
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -244,7 +244,7 @@ bugreports:
     actual-result: |
       Остается выбраный вами язык
 
-- summary: |
+  - summary: |
       Не подписан чекбокс бренда
     environment: |
       Google Chrome 159.0.8154.113 (официальная сборка) (64 бит) (cohort: Stable)
@@ -254,4 +254,4 @@ bugreports:
     expected-result: |
       Не подписан чекбокс одного бренда    
     actual-result: |
-      Все чекбоксы подписаны 
+      Все чекбоксы подписаны
